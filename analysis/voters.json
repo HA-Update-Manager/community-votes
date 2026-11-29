@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-11-28T11:38:10.645Z",
+  "generated_at": "2026-11-29T11:49:34.601Z",
   "summary": {
     "total_voters": 21,
-    "total_votes": 366,
-    "total_jumps_rated": 331
+    "total_votes": 371,
+    "total_jumps_rated": 335
   },
   "voters": [
     {
       "username": "klaptafel",
-      "total_votes": 89,
+      "total_votes": 90,
       "healthy_votes": 76,
-      "problematic_votes": 13,
+      "problematic_votes": 14,
       "agreements": 11,
       "contradictions": 0,
       "first_vote_at": "2026-07-24T09:04:38.233Z",
-      "last_vote_at": "2026-11-25T14:01:25.861Z",
+      "last_vote_at": "2026-11-29T08:24:29.304Z",
       "reliability_score": 1
     },
     {
@@ -30,14 +30,14 @@
     },
     {
       "username": "colfin22",
-      "total_votes": 59,
-      "healthy_votes": 57,
+      "total_votes": 63,
+      "healthy_votes": 61,
       "problematic_votes": 2,
-      "agreements": 7,
+      "agreements": 8,
       "contradictions": 1,
       "first_vote_at": "2026-08-15T11:34:17.608Z",
-      "last_vote_at": "2026-11-21T09:25:28.005Z",
-      "reliability_score": 0.875
+      "last_vote_at": "2026-11-28T22:43:43.238Z",
+      "reliability_score": 0.889
     },
     {
       "username": "DunLaoghaire1",
@@ -55,7 +55,7 @@
       "total_votes": 21,
       "healthy_votes": 20,
       "problematic_votes": 1,
-      "agreements": 5,
+      "agreements": 6,
       "contradictions": 0,
       "first_vote_at": "2026-11-21T21:38:01.509Z",
       "last_vote_at": "2026-11-27T20:14:51.972Z",
