@@ -11,7 +11,7 @@ request.
 
 | Total votes | Voters | Jumps rated |
 |---|---|---|
-| 371 | 21 | 335 |
+| 373 | 21 | 337 |
 
 <!-- SUMMARY:END -->
 
@@ -91,6 +91,6 @@ whether this person is still actually around to vote today.
 | 3 | @DunLaoghaire1 | 36 | 100% | 36 | 0 | 2026-11-24 |
 | 4 | @MacdiverOne | 21 | 100% | 20 | 1 | 2026-11-27 |
 | 5 | @Coolmanchambers | 14 | 100% | 14 | 0 | 2026-09-21 |
-| 6 | @colfin22 | 63 | 89% | 61 | 2 | 2026-11-28 |
+| 6 | @colfin22 | 65 | 89% | 63 | 2 | 2026-11-30 |
 
 <!-- TOP_VOTERS:END -->
