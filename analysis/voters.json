@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-29T11:49:34.601Z",
+  "generated_at": "2026-11-30T13:26:11.912Z",
   "summary": {
     "total_voters": 21,
-    "total_votes": 371,
-    "total_jumps_rated": 335
+    "total_votes": 373,
+    "total_jumps_rated": 337
   },
   "voters": [
     {
@@ -30,13 +30,13 @@
     },
     {
       "username": "colfin22",
-      "total_votes": 63,
-      "healthy_votes": 61,
+      "total_votes": 65,
+      "healthy_votes": 63,
       "problematic_votes": 2,
       "agreements": 8,
       "contradictions": 1,
       "first_vote_at": "2026-08-15T11:34:17.608Z",
-      "last_vote_at": "2026-11-28T22:43:43.238Z",
+      "last_vote_at": "2026-11-30T08:18:17.350Z",
       "reliability_score": 0.889
     },
     {
