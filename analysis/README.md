@@ -11,7 +11,7 @@ request.
 
 | Total votes | Voters | Jumps rated |
 |---|---|---|
-| 373 | 21 | 337 |
+| 377 | 21 | 341 |
 
 <!-- SUMMARY:END -->
 
@@ -87,7 +87,7 @@ whether this person is still actually around to vote today.
 | # | Voter | Total votes | Reliability | Healthy | Problematic | Last voted |
 |---|-------|-------------|-------------|---------|-------------|------------|
 | 1 | @klaptafel | 90 | 100% | 76 | 14 | 2026-11-29 |
-| 2 | @hakbjo | 66 | 100% | 66 | 0 | 2026-11-26 |
+| 2 | @hakbjo | 70 | 100% | 70 | 0 | 2026-11-30 |
 | 3 | @DunLaoghaire1 | 36 | 100% | 36 | 0 | 2026-11-24 |
 | 4 | @MacdiverOne | 21 | 100% | 20 | 1 | 2026-11-27 |
 | 5 | @Coolmanchambers | 14 | 100% | 14 | 0 | 2026-09-21 |
