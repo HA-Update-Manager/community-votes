@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-30T13:26:11.912Z",
+  "generated_at": "2026-12-01T20:54:24.396Z",
   "summary": {
     "total_voters": 21,
-    "total_votes": 373,
-    "total_jumps_rated": 337
+    "total_votes": 377,
+    "total_jumps_rated": 341
   },
   "voters": [
     {
@@ -19,13 +19,13 @@
     },
     {
       "username": "hakbjo",
-      "total_votes": 66,
-      "healthy_votes": 66,
+      "total_votes": 70,
+      "healthy_votes": 70,
       "problematic_votes": 0,
       "agreements": 8,
       "contradictions": 0,
       "first_vote_at": "2026-11-07T08:00:47.972Z",
-      "last_vote_at": "2026-11-26T16:05:30.988Z",
+      "last_vote_at": "2026-11-30T20:48:46.474Z",
       "reliability_score": 1
     },
     {
