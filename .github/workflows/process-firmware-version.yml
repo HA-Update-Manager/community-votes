@@ -2,12 +2,28 @@ name: Process firmware-version submission
 
 on:
   issues:
-    # "reopened" is check-stuck-votes.yml's own self-healing retry for this
-    # workflow specifically (see that file): closing and reopening an issue
-    # that crashed mid-write re-fires this same processing from scratch,
-    # with no human in the loop, the one thing a submission issue has that
-    # a vote issue doesn't.
+    # "reopened" covers a human manually reopening a closed submission (a
+    # rejection they believe was wrong, say) -- NOT check-stuck-votes.yml's
+    # own self-heal anymore (see workflow_dispatch below for why).
     types: [opened, reopened]
+  # check-stuck-votes.yml's own self-healing retry for this workflow
+  # specifically, dispatched directly with the stuck issue's number.
+  # Deliberately not a plain close+reopen (what this used to be, and what
+  # the "reopened" trigger above was originally added for) -- confirmed
+  # live, 2026-12-03, on 3 real stuck issues (#599/#601/#602): GitHub never
+  # fires a new workflow run for an issue event performed by the default
+  # GITHUB_TOKEN itself (an undocumented-in-the-UI but real anti-recursion
+  # rule -- events triggered by GITHUB_TOKEN never start another workflow
+  # run, except workflow_dispatch/repository_dispatch). The close+reopen
+  # showed up in each issue's own timeline, right on schedule, but this
+  # workflow never actually ran again for any of them -- the "one free
+  # retry, no human needed" self-heal was silently a no-op every time it
+  # ever fired, for any issue, not just these three.
+  workflow_dispatch:
+    inputs:
+      issue_number:
+        description: "Issue number to (re)process"
+        required: true
 
 permissions:
   contents: write
@@ -22,7 +38,15 @@ jobs:
           script: |
             const owner = context.repo.owner;
             const repo = context.repo.repo;
-            const issue = context.payload.issue;
+            // context.payload.issue only exists for the real "issues" event
+            // above -- a workflow_dispatch run (check-stuck-votes.yml's own
+            // retry, see this workflow's own "on" comment) has no such
+            // payload, just its own inputs, so the issue is fetched fresh
+            // by number instead.
+            const issue = context.payload.issue
+              || (await github.rest.issues.get({
+                owner, repo, issue_number: Number(context.payload.inputs.issue_number),
+              })).data;
             const author = issue.user.login;
 
             async function comment(body) {
