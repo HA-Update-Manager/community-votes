@@ -37,15 +37,24 @@
           "weight": 1,
           "created_at": "2026-12-04T11:29:24.374Z",
           "updated_at": null
+        },
+        "Kurisutian": {
+          "verdict": "healthy",
+          "reason_category": null,
+          "notes": null,
+          "link": null,
+          "weight": 1,
+          "created_at": "2026-12-04T15:02:02.372Z",
+          "updated_at": null
         }
       },
       "verdict": {
-        "healthy_count": 4,
+        "healthy_count": 5,
         "problematic_count": 0,
         "quorum": 3,
         "quorum_reached": true,
         "auto_install_eligible": true,
-        "updated_at": "2026-12-04T11:29:24.378Z"
+        "updated_at": "2026-12-04T15:02:02.377Z"
       }
     }
   }
