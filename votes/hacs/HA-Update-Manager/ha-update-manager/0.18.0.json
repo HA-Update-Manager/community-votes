@@ -28,15 +28,24 @@
           "weight": 1,
           "created_at": "2026-12-04T03:01:13.292Z",
           "updated_at": null
+        },
+        "IVI053": {
+          "verdict": "healthy",
+          "reason_category": null,
+          "notes": null,
+          "link": null,
+          "weight": 1,
+          "created_at": "2026-12-04T11:29:46.127Z",
+          "updated_at": null
         }
       },
       "verdict": {
-        "healthy_count": 3,
+        "healthy_count": 4,
         "problematic_count": 0,
         "quorum": 3,
         "quorum_reached": true,
         "auto_install_eligible": true,
-        "updated_at": "2026-12-04T03:01:13.297Z"
+        "updated_at": "2026-12-04T11:29:46.131Z"
       }
     }
   }
