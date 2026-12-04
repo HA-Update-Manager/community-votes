@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-03T02:02:44.187Z",
+  "generated_at": "2026-12-04T04:08:09.408Z",
   "summary": {
-    "total_voters": 22,
-    "total_votes": 389,
-    "total_jumps_rated": 351
+    "total_voters": 25,
+    "total_votes": 478,
+    "total_jumps_rated": 427
   },
   "voters": [
     {
@@ -22,7 +22,7 @@
       "total_votes": 70,
       "healthy_votes": 70,
       "problematic_votes": 0,
-      "agreements": 8,
+      "agreements": 9,
       "contradictions": 0,
       "first_vote_at": "2026-11-07T08:00:47.972Z",
       "last_vote_at": "2026-11-30T20:48:46.474Z",
@@ -40,11 +40,22 @@
       "reliability_score": 0.9
     },
     {
+      "username": "Devlin73",
+      "total_votes": 56,
+      "healthy_votes": 56,
+      "problematic_votes": 0,
+      "agreements": 6,
+      "contradictions": 0,
+      "first_vote_at": "2026-12-03T05:39:35.825Z",
+      "last_vote_at": "2026-12-03T05:44:31.154Z",
+      "reliability_score": 1
+    },
+    {
       "username": "DunLaoghaire1",
       "total_votes": 36,
       "healthy_votes": 36,
       "problematic_votes": 0,
-      "agreements": 6,
+      "agreements": 7,
       "contradictions": 0,
       "first_vote_at": "2026-11-08T08:07:41.813Z",
       "last_vote_at": "2026-11-24T10:17:38.091Z",
@@ -52,13 +63,24 @@
     },
     {
       "username": "MacdiverOne",
-      "total_votes": 21,
-      "healthy_votes": 20,
+      "total_votes": 28,
+      "healthy_votes": 27,
       "problematic_votes": 1,
-      "agreements": 6,
+      "agreements": 9,
       "contradictions": 0,
       "first_vote_at": "2026-11-21T21:38:01.509Z",
-      "last_vote_at": "2026-11-27T20:14:51.972Z",
+      "last_vote_at": "2026-12-04T03:01:13.292Z",
+      "reliability_score": 1
+    },
+    {
+      "username": "DunKalevra",
+      "total_votes": 21,
+      "healthy_votes": 21,
+      "problematic_votes": 0,
+      "agreements": 9,
+      "contradictions": 0,
+      "first_vote_at": "2026-11-10T21:16:47.394Z",
+      "last_vote_at": "2026-12-03T08:06:05.470Z",
       "reliability_score": 1
     },
     {
@@ -95,14 +117,14 @@
       "reliability_score": 1
     },
     {
-      "username": "DunKalevra",
+      "username": "wvanolst84-cell",
       "total_votes": 10,
       "healthy_votes": 10,
       "problematic_votes": 0,
-      "agreements": 2,
+      "agreements": 4,
       "contradictions": 0,
-      "first_vote_at": "2026-11-10T21:16:47.394Z",
-      "last_vote_at": "2026-12-02T21:11:23.972Z",
+      "first_vote_at": "2026-11-18T12:43:04.254Z",
+      "last_vote_at": "2026-12-03T08:19:45.631Z",
       "reliability_score": 1
     },
     {
@@ -150,6 +172,17 @@
       "reliability_score": 1
     },
     {
+      "username": "uhuwald",
+      "total_votes": 5,
+      "healthy_votes": 5,
+      "problematic_votes": 0,
+      "agreements": 0,
+      "contradictions": 0,
+      "first_vote_at": "2026-12-03T20:23:46.474Z",
+      "last_vote_at": "2026-12-03T20:24:44.971Z",
+      "reliability_score": null
+    },
+    {
       "username": "vincent516",
       "total_votes": 4,
       "healthy_votes": 4,
@@ -165,7 +198,7 @@
       "total_votes": 4,
       "healthy_votes": 4,
       "problematic_votes": 0,
-      "agreements": 2,
+      "agreements": 3,
       "contradictions": 0,
       "first_vote_at": "2026-12-02T19:52:17.921Z",
       "last_vote_at": "2026-12-02T19:52:43.861Z",
@@ -238,15 +271,15 @@
       "reliability_score": null
     },
     {
-      "username": "wvanolst84-cell",
+      "username": "dehaessven-Home",
       "total_votes": 1,
       "healthy_votes": 1,
       "problematic_votes": 0,
-      "agreements": 1,
+      "agreements": 0,
       "contradictions": 0,
-      "first_vote_at": "2026-11-18T12:43:04.254Z",
-      "last_vote_at": "2026-11-18T12:43:04.254Z",
-      "reliability_score": 1
+      "first_vote_at": "2026-12-03T23:04:02.021Z",
+      "last_vote_at": "2026-12-03T23:04:02.021Z",
+      "reliability_score": null
     }
   ]
 }
