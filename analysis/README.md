@@ -11,7 +11,7 @@ request.
 
 | Total votes | Voters | Jumps rated |
 |---|---|---|
-| 478 | 25 | 427 |
+| 528 | 27 | 463 |
 
 <!-- SUMMARY:END -->
 
@@ -86,15 +86,15 @@ whether this person is still actually around to vote today.
 
 | # | Voter | Total votes | Reliability | Healthy | Problematic | Last voted |
 |---|-------|-------------|-------------|---------|-------------|------------|
-| 1 | @klaptafel | 90 | 100% | 76 | 14 | 2026-11-29 |
+| 1 | @klaptafel | 96 | 100% | 82 | 14 | 2026-12-04 |
 | 2 | @hakbjo | 70 | 100% | 70 | 0 | 2026-11-30 |
 | 3 | @Devlin73 | 56 | 100% | 56 | 0 | 2026-12-03 |
 | 4 | @DunLaoghaire1 | 36 | 100% | 36 | 0 | 2026-11-24 |
-| 5 | @MacdiverOne | 28 | 100% | 27 | 1 | 2026-12-04 |
-| 6 | @DunKalevra | 21 | 100% | 21 | 0 | 2026-12-03 |
-| 7 | @Coolmanchambers | 14 | 100% | 14 | 0 | 2026-09-21 |
-| 8 | @wvanolst84-cell | 10 | 100% | 10 | 0 | 2026-12-03 |
-| 9 | @franlerma | 4 | 100% | 4 | 0 | 2026-12-02 |
-| 10 | @colfin22 | 65 | 90% | 63 | 2 | 2026-11-30 |
+| 5 | @Kurisutian | 33 | 100% | 33 | 0 | 2026-12-05 |
+| 6 | @MacdiverOne | 30 | 100% | 29 | 1 | 2026-12-05 |
+| 7 | @DunKalevra | 21 | 100% | 21 | 0 | 2026-12-03 |
+| 8 | @Coolmanchambers | 14 | 100% | 14 | 0 | 2026-09-21 |
+| 9 | @wvanolst84-cell | 10 | 100% | 10 | 0 | 2026-12-03 |
+| 10 | @IVI053 | 5 | 100% | 5 | 0 | 2026-12-04 |
 
 <!-- TOP_VOTERS:END -->
