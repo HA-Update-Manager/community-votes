@@ -11,7 +11,7 @@ request.
 
 | Total votes | Voters | Jumps rated |
 |---|---|---|
-| 534 | 28 | 467 |
+| 546 | 31 | 474 |
 
 <!-- SUMMARY:END -->
 
