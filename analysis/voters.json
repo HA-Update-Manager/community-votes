@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-06T11:45:33.372Z",
+  "generated_at": "2026-12-07T13:08:29.874Z",
   "summary": {
-    "total_voters": 28,
-    "total_votes": 534,
-    "total_jumps_rated": 467
+    "total_voters": 31,
+    "total_votes": 546,
+    "total_jumps_rated": 474
   },
   "voters": [
     {
@@ -162,13 +162,24 @@
     },
     {
       "username": "subandisaputrastronghold",
+      "total_votes": 7,
+      "healthy_votes": 7,
+      "problematic_votes": 0,
+      "agreements": 1,
+      "contradictions": 0,
+      "first_vote_at": "2026-12-04T14:27:13.011Z",
+      "last_vote_at": "2026-12-06T15:00:45.957Z",
+      "reliability_score": 1
+    },
+    {
+      "username": "p1ranha",
       "total_votes": 6,
       "healthy_votes": 6,
       "problematic_votes": 0,
       "agreements": 1,
       "contradictions": 0,
-      "first_vote_at": "2026-12-04T14:27:13.011Z",
-      "last_vote_at": "2026-12-04T14:27:34.540Z",
+      "first_vote_at": "2026-12-07T10:17:59.156Z",
+      "last_vote_at": "2026-12-07T10:18:21.675Z",
       "reliability_score": 1
     },
     {
@@ -249,6 +260,17 @@
       "reliability_score": 1
     },
     {
+      "username": "neebski",
+      "total_votes": 3,
+      "healthy_votes": 3,
+      "problematic_votes": 0,
+      "agreements": 2,
+      "contradictions": 0,
+      "first_vote_at": "2026-12-07T02:53:25.704Z",
+      "last_vote_at": "2026-12-07T02:53:37.133Z",
+      "reliability_score": 1
+    },
+    {
       "username": "Squixx",
       "total_votes": 3,
       "healthy_votes": 2,
@@ -269,6 +291,17 @@
       "first_vote_at": "2026-08-17T05:02:30.280Z",
       "last_vote_at": "2026-08-17T05:02:41.568Z",
       "reliability_score": null
+    },
+    {
+      "username": "dehaessven-Home",
+      "total_votes": 2,
+      "healthy_votes": 2,
+      "problematic_votes": 0,
+      "agreements": 1,
+      "contradictions": 0,
+      "first_vote_at": "2026-12-03T23:04:02.021Z",
+      "last_vote_at": "2026-12-06T16:24:43.154Z",
+      "reliability_score": 1
     },
     {
       "username": "paulgbrichardson",
@@ -304,15 +337,15 @@
       "reliability_score": null
     },
     {
-      "username": "dehaessven-Home",
+      "username": "tonan13",
       "total_votes": 1,
       "healthy_votes": 1,
       "problematic_votes": 0,
-      "agreements": 0,
+      "agreements": 1,
       "contradictions": 0,
-      "first_vote_at": "2026-12-03T23:04:02.021Z",
-      "last_vote_at": "2026-12-03T23:04:02.021Z",
-      "reliability_score": null
+      "first_vote_at": "2026-12-06T15:35:18.832Z",
+      "last_vote_at": "2026-12-06T15:35:18.832Z",
+      "reliability_score": 1
     }
   ]
 }
