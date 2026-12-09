@@ -4,12 +4,12 @@
       "votes": {
         "camjc": {
           "verdict": "problematic",
-          "reason_category": "broken functionality",
-          "notes": "now saying invalid lat, long. broken completely.",
-          "link": null,
+          "reason_category": "other",
+          "notes": "issue is BOM deprecating APIs. \n\nissue exists on all v1 versions available at the moment, doesn’t matter if you upgrade or not.",
+          "link": "https://github.com/bremor/bureau_of_meteorology/issues/385",
           "weight": 1,
           "created_at": "2026-12-09T20:59:16.210Z",
-          "updated_at": null
+          "updated_at": "2026-12-09T21:02:13.879Z"
         }
       },
       "verdict": {
@@ -18,7 +18,7 @@
         "quorum": 3,
         "quorum_reached": false,
         "auto_install_eligible": false,
-        "updated_at": "2026-12-09T20:59:16.214Z"
+        "updated_at": "2026-12-09T21:02:13.884Z"
       }
     }
   }
