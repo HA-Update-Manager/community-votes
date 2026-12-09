@@ -11,7 +11,7 @@ request.
 
 | Total votes | Voters | Jumps rated |
 |---|---|---|
-| 585 | 32 | 504 |
+| 658 | 35 | 558 |
 
 <!-- SUMMARY:END -->
 
@@ -87,14 +87,14 @@ whether this person is still actually around to vote today.
 | # | Voter | Total votes | Reliability | Healthy | Problematic | Last voted |
 |---|-------|-------------|-------------|---------|-------------|------------|
 | 1 | @klaptafel | 97 | 100% | 82 | 15 | 2026-12-06 |
-| 2 | @hakbjo | 73 | 100% | 73 | 0 | 2026-12-05 |
+| 2 | @hakbjo | 81 | 100% | 81 | 0 | 2026-12-09 |
 | 3 | @Devlin73 | 56 | 100% | 56 | 0 | 2026-12-03 |
 | 4 | @infosebas | 48 | 100% | 47 | 1 | 2026-12-07 |
-| 5 | @DunLaoghaire1 | 36 | 100% | 36 | 0 | 2026-11-24 |
-| 6 | @Kurisutian | 33 | 100% | 33 | 0 | 2026-12-05 |
-| 7 | @MacdiverOne | 30 | 100% | 29 | 1 | 2026-12-05 |
-| 8 | @DunKalevra | 21 | 100% | 21 | 0 | 2026-12-03 |
-| 9 | @Coolmanchambers | 14 | 100% | 14 | 0 | 2026-09-21 |
-| 10 | @wvanolst84-cell | 10 | 100% | 10 | 0 | 2026-12-03 |
+| 5 | @DiGiSoUL84 | 48 | 100% | 48 | 0 | 2026-12-09 |
+| 6 | @DunLaoghaire1 | 36 | 100% | 36 | 0 | 2026-11-24 |
+| 7 | @Kurisutian | 33 | 100% | 33 | 0 | 2026-12-05 |
+| 8 | @MacdiverOne | 30 | 100% | 29 | 1 | 2026-12-05 |
+| 9 | @DunKalevra | 21 | 100% | 21 | 0 | 2026-12-03 |
+| 10 | @wvanolst84-cell | 15 | 100% | 15 | 0 | 2026-12-09 |
 
 <!-- TOP_VOTERS:END -->
