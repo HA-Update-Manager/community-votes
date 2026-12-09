@@ -1,0 +1,25 @@
+{
+  "jumps": {
+    "1.5.0": {
+      "votes": {
+        "camjc": {
+          "verdict": "problematic",
+          "reason_category": "broken functionality",
+          "notes": "now saying invalid lat, long. broken completely.",
+          "link": null,
+          "weight": 1,
+          "created_at": "2026-12-09T20:59:16.210Z",
+          "updated_at": null
+        }
+      },
+      "verdict": {
+        "healthy_count": 0,
+        "problematic_count": 1,
+        "quorum": 3,
+        "quorum_reached": false,
+        "auto_install_eligible": false,
+        "updated_at": "2026-12-09T20:59:16.214Z"
+      }
+    }
+  }
+}
