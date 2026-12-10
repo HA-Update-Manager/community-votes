@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-09T16:27:57.913Z",
+  "generated_at": "2026-12-10T17:59:49.190Z",
   "summary": {
-    "total_voters": 35,
-    "total_votes": 658,
-    "total_jumps_rated": 558
+    "total_voters": 39,
+    "total_votes": 701,
+    "total_jumps_rated": 591
   },
   "voters": [
     {
@@ -55,7 +55,7 @@
       "total_votes": 48,
       "healthy_votes": 47,
       "problematic_votes": 1,
-      "agreements": 11,
+      "agreements": 12,
       "contradictions": 0,
       "first_vote_at": "2026-10-19T11:47:38.682Z",
       "last_vote_at": "2026-12-07T14:17:13.047Z",
@@ -85,13 +85,24 @@
     },
     {
       "username": "Kurisutian",
-      "total_votes": 33,
-      "healthy_votes": 33,
+      "total_votes": 34,
+      "healthy_votes": 34,
       "problematic_votes": 0,
-      "agreements": 8,
+      "agreements": 9,
       "contradictions": 0,
       "first_vote_at": "2026-10-30T10:58:31.929Z",
-      "last_vote_at": "2026-12-05T07:32:52.804Z",
+      "last_vote_at": "2026-12-10T07:24:34.671Z",
+      "reliability_score": 1
+    },
+    {
+      "username": "danslabs",
+      "total_votes": 31,
+      "healthy_votes": 31,
+      "problematic_votes": 0,
+      "agreements": 7,
+      "contradictions": 0,
+      "first_vote_at": "2026-12-09T19:47:20.568Z",
+      "last_vote_at": "2026-12-10T16:56:06.180Z",
       "reliability_score": 1
     },
     {
@@ -161,6 +172,17 @@
       "reliability_score": 1
     },
     {
+      "username": "camjc",
+      "total_votes": 10,
+      "healthy_votes": 9,
+      "problematic_votes": 1,
+      "agreements": 1,
+      "contradictions": 0,
+      "first_vote_at": "2026-12-08T10:09:50.404Z",
+      "last_vote_at": "2026-12-09T21:02:13.879Z",
+      "reliability_score": 1
+    },
+    {
       "username": "Stinocon",
       "total_votes": 9,
       "healthy_votes": 9,
@@ -183,17 +205,6 @@
       "reliability_score": 1
     },
     {
-      "username": "camjc",
-      "total_votes": 7,
-      "healthy_votes": 7,
-      "problematic_votes": 0,
-      "agreements": 1,
-      "contradictions": 0,
-      "first_vote_at": "2026-12-08T10:09:50.404Z",
-      "last_vote_at": "2026-12-08T10:10:47.144Z",
-      "reliability_score": 1
-    },
-    {
       "username": "p1ranha",
       "total_votes": 6,
       "healthy_votes": 6,
@@ -202,6 +213,17 @@
       "contradictions": 0,
       "first_vote_at": "2026-12-07T10:17:59.156Z",
       "last_vote_at": "2026-12-07T10:18:21.675Z",
+      "reliability_score": 1
+    },
+    {
+      "username": "dehaessven-Home",
+      "total_votes": 6,
+      "healthy_votes": 6,
+      "problematic_votes": 0,
+      "agreements": 3,
+      "contradictions": 0,
+      "first_vote_at": "2026-12-03T23:04:02.021Z",
+      "last_vote_at": "2026-12-09T20:02:11.300Z",
       "reliability_score": 1
     },
     {
@@ -315,14 +337,14 @@
       "reliability_score": null
     },
     {
-      "username": "dehaessven-Home",
+      "username": "MaciejMasternak",
       "total_votes": 2,
       "healthy_votes": 2,
       "problematic_votes": 0,
       "agreements": 1,
       "contradictions": 0,
-      "first_vote_at": "2026-12-03T23:04:02.021Z",
-      "last_vote_at": "2026-12-06T16:24:43.154Z",
+      "first_vote_at": "2026-12-10T03:30:09.441Z",
+      "last_vote_at": "2026-12-10T03:30:14.619Z",
       "reliability_score": 1
     },
     {
@@ -359,6 +381,17 @@
       "reliability_score": 1
     },
     {
+      "username": "carasen12",
+      "total_votes": 1,
+      "healthy_votes": 1,
+      "problematic_votes": 0,
+      "agreements": 0,
+      "contradictions": 0,
+      "first_vote_at": "2026-12-09T16:41:08.215Z",
+      "last_vote_at": "2026-12-09T16:41:08.215Z",
+      "reliability_score": null
+    },
+    {
       "username": "UdiniMnu",
       "total_votes": 1,
       "healthy_votes": 1,
@@ -389,6 +422,17 @@
       "contradictions": 0,
       "first_vote_at": "2026-12-09T09:21:38.816Z",
       "last_vote_at": "2026-12-09T09:21:38.816Z",
+      "reliability_score": 1
+    },
+    {
+      "username": "codebykat",
+      "total_votes": 1,
+      "healthy_votes": 1,
+      "problematic_votes": 0,
+      "agreements": 1,
+      "contradictions": 0,
+      "first_vote_at": "2026-12-09T16:36:54.124Z",
+      "last_vote_at": "2026-12-09T16:36:54.124Z",
       "reliability_score": 1
     }
   ]
