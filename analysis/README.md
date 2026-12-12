@@ -11,7 +11,7 @@ request.
 
 | Total votes | Voters | Jumps rated |
 |---|---|---|
-| 763 | 40 | 625 |
+| 775 | 41 | 630 |
 
 <!-- SUMMARY:END -->
 
@@ -91,7 +91,7 @@ whether this person is still actually around to vote today.
 | 3 | @Devlin73 | 56 | 100% | 56 | 0 | 2026-12-03 |
 | 4 | @infosebas | 48 | 100% | 47 | 1 | 2026-12-07 |
 | 5 | @DiGiSoUL84 | 48 | 100% | 48 | 0 | 2026-12-09 |
-| 6 | @MacdiverOne | 38 | 100% | 37 | 1 | 2026-12-11 |
+| 6 | @MacdiverOne | 41 | 100% | 40 | 1 | 2026-12-11 |
 | 7 | @DunLaoghaire1 | 36 | 100% | 36 | 0 | 2026-11-24 |
 | 8 | @danslabs | 36 | 100% | 36 | 0 | 2026-12-11 |
 | 9 | @Kurisutian | 34 | 100% | 34 | 0 | 2026-12-10 |
