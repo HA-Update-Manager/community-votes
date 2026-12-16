@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-15T22:56:17.392Z",
+  "generated_at": "2026-12-16T14:14:16.391Z",
   "summary": {
-    "total_voters": 44,
-    "total_votes": 855,
-    "total_jumps_rated": 689
+    "total_voters": 45,
+    "total_votes": 856,
+    "total_jumps_rated": 690
   },
   "voters": [
     {
@@ -455,6 +455,17 @@
       "contradictions": 0,
       "first_vote_at": "2026-12-09T16:41:08.215Z",
       "last_vote_at": "2026-12-09T16:41:08.215Z",
+      "reliability_score": null
+    },
+    {
+      "username": "LandRocket",
+      "total_votes": 1,
+      "healthy_votes": 1,
+      "problematic_votes": 0,
+      "agreements": 0,
+      "contradictions": 0,
+      "first_vote_at": "2026-12-16T12:07:22.524Z",
+      "last_vote_at": "2026-12-16T12:07:22.524Z",
       "reliability_score": null
     },
     {
