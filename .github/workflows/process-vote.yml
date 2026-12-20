@@ -240,7 +240,8 @@ jobs:
 
             const component = (fields["Component"] || "").trim();
             const ownerRepo = (fields["Owner/repo"] || "").trim();
-            const manufacturerModel = (fields["Manufacturer/model"] || "").trim();
+            const manufacturer = (fields["Manufacturer"] || "").trim();
+            const model = (fields["Model"] || "").trim();
             const appSlug = (fields["App slug"] || "").trim();
 
             if (category === "home-assistant") {
@@ -258,12 +259,40 @@ jobs:
               maintainerOwner = parts[0];
               identitySegments = parts;
             } else if (category === "devices") {
-              const parts = manufacturerModel.split("/");
-              if (parts.length !== 2 || !parts[0] || !parts[1]) {
-                await reject('manufacturer/model must be in the format "manufacturer/model".');
+              // Manufacturer and model are two separate form fields (not a
+              // single "manufacturer/model" field split on "/") precisely
+              // because a model name itself can (and for several real
+              // Philips Hue bulbs does, e.g. "Hue white and color ambiance
+              // E26/E27/E14") contain slashes of its own -- found live,
+              // 2026-12-20: every one of those real submissions was
+              // rejected outright by the old split-and-require-exactly-2
+              // validation this replaced.
+              let resolvedManufacturer = manufacturer;
+              let resolvedModel = model;
+              if (!resolvedManufacturer && !resolvedModel) {
+                // Temporary fallback for a vote submitted by an
+                // update_manager integration that hasn't updated to the
+                // two-field version of vote_issue_body.py yet -- its body
+                // still only has the old combined "### Manufacturer/model"
+                // field. Splits on the *first* slash only (manufacturer
+                // names themselves never contain one), which is at least
+                // as correct as the old behavior for this specific caller,
+                // though still unable to help a model name containing a
+                // slash fully until that integration version updates.
+                // Safe to remove once enough time has passed that no
+                // un-updated integration is still sending the old field.
+                const legacyCombined = (fields["Manufacturer/model"] || "").trim();
+                const slashIndex = legacyCombined.indexOf("/");
+                if (slashIndex > 0) {
+                  resolvedManufacturer = legacyCombined.slice(0, slashIndex);
+                  resolvedModel = legacyCombined.slice(slashIndex + 1);
+                }
+              }
+              if (!resolvedManufacturer || !resolvedModel) {
+                await reject("both manufacturer and model are required.");
                 return;
               }
-              identitySegments = parts;
+              identitySegments = [resolvedManufacturer, resolvedModel];
             } else if (category === "apps") {
               if (!appSlug) {
                 await reject("app slug is missing.");

@@ -53,11 +53,18 @@ body:
       placeholder: owner/repo
 
   - type: input
-    id: manufacturer_model
+    id: manufacturer
     attributes:
-      label: Manufacturer/model
-      description: 'Only for category "devices". Format: manufacturer/model'
-      placeholder: manufacturer/model
+      label: Manufacturer
+      description: 'Only for category "devices"'
+      placeholder: Philips
+
+  - type: input
+    id: model
+    attributes:
+      label: Model
+      description: 'Only for category "devices". The model name itself can contain slashes, that''s fine here.'
+      placeholder: Hue white and color ambiance E26/E27/E14
 
   - type: input
     id: app_slug
