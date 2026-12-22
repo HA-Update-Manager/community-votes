@@ -401,4 +401,13 @@ jobs:
               owner, repo, issue_number: issue.number,
               title: `[vote] ${category}/${identitySegments.join("/")}: ${fromVersion} -> ${toVersion}`,
             });
+            // verdict is already validated against VALID_VERDICTS above by
+            // the time this runs, so this is always exactly "healthy" or
+            // "problematic" -- makes the issue list itself scannable at a
+            // glance (direct user feedback, 2026-12-22), on top of the
+            // "vote" label every vote issue already gets. Same reasoning
+            // as that one's own comment for why this is applied by this
+            // Action's own token rather than trusted from the issue's own
+            // creation request.
+            await github.rest.issues.addLabels({ owner, repo, issue_number: issue.number, labels: [verdict] });
             await closeIssue();
