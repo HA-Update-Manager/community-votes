@@ -181,7 +181,11 @@ jobs:
             const reasonCategory = (fields["Reason category"] || "").trim();
             const link = (fields["Issue or changelog link"] || "").trim();
 
-            const VALID_CATEGORIES = ["home-assistant", "hacs", "devices", "apps", "blueprint"];
+            // "marketplace" accepted alongside "hacs" ahead of anything
+            // actually sending it (planned hacs->marketplace rename,
+            // 2026-12-22) -- see the "marketplace" branch below for why
+            // "hacs" itself is never removed from this list.
+            const VALID_CATEGORIES = ["home-assistant", "hacs", "marketplace", "devices", "apps", "blueprint"];
             const VALID_VERDICTS = ["healthy", "problematic"];
             const VALID_REASONS = [
               "broken functionality",
@@ -250,7 +254,16 @@ jobs:
                 return;
               }
               identitySegments = [component];
-            } else if (category === "hacs") {
+            } else if (category === "hacs" || category === "marketplace") {
+              // "marketplace" is the planned successor name for this exact
+              // same category (HA 2026.11 replaces the separate HACS
+              // integration with a core-native one) -- accepted and
+              // handled identically to "hacs" ahead of anything actually
+              // sending it, so that whenever ha-update-manager/vote.yml
+              // switch over, nothing here needs touching again. "hacs"
+              // itself is never removed from VALID_CATEGORIES above, not
+              // even once that switch happens: an already-open vote issue,
+              // or a not-yet-updated client, must keep working.
               const parts = ownerRepo.split("/");
               if (parts.length !== 2 || !parts[0] || !parts[1]) {
                 await reject('owner/repo must be in the format "owner/repo".');
