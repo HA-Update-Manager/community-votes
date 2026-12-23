@@ -11,7 +11,7 @@ request.
 
 | Total votes | Voters | Jumps rated |
 |---|---|---|
-| 948 | 48 | 749 |
+| 955 | 49 | 754 |
 
 <!-- SUMMARY:END -->
 
@@ -86,10 +86,10 @@ whether this person is still actually around to vote today.
 
 | # | Voter | Total votes | Reliability | Healthy | Problematic | Last voted |
 |---|-------|-------------|-------------|---------|-------------|------------|
-| 1 | @hakbjo | 105 | 100% | 105 | 0 | 2026-12-21 |
-| 2 | @klaptafel | 102 | 100% | 87 | 15 | 2026-12-20 |
+| 1 | @klaptafel | 105 | 100% | 90 | 15 | 2026-12-22 |
+| 2 | @hakbjo | 105 | 100% | 105 | 0 | 2026-12-21 |
 | 3 | @MacdiverOne | 81 | 100% | 80 | 1 | 2026-12-21 |
-| 4 | @danslabs | 70 | 100% | 70 | 0 | 2026-12-21 |
+| 4 | @danslabs | 72 | 100% | 72 | 0 | 2026-12-22 |
 | 5 | @infosebas | 63 | 100% | 62 | 1 | 2026-12-14 |
 | 6 | @Devlin73 | 56 | 100% | 56 | 0 | 2026-12-03 |
 | 7 | @DiGiSoUL84 | 48 | 100% | 48 | 0 | 2026-12-09 |
