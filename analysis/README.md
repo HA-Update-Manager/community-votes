@@ -11,7 +11,7 @@ request.
 
 | Total votes | Voters | Jumps rated |
 |---|---|---|
-| 955 | 49 | 754 |
+| 1008 | 51 | 788 |
 
 <!-- SUMMARY:END -->
 
@@ -86,15 +86,15 @@ whether this person is still actually around to vote today.
 
 | # | Voter | Total votes | Reliability | Healthy | Problematic | Last voted |
 |---|-------|-------------|-------------|---------|-------------|------------|
-| 1 | @klaptafel | 105 | 100% | 90 | 15 | 2026-12-22 |
+| 1 | @klaptafel | 107 | 100% | 92 | 15 | 2026-12-24 |
 | 2 | @hakbjo | 105 | 100% | 105 | 0 | 2026-12-21 |
 | 3 | @MacdiverOne | 81 | 100% | 80 | 1 | 2026-12-21 |
 | 4 | @danslabs | 72 | 100% | 72 | 0 | 2026-12-22 |
 | 5 | @infosebas | 63 | 100% | 62 | 1 | 2026-12-14 |
 | 6 | @Devlin73 | 56 | 100% | 56 | 0 | 2026-12-03 |
-| 7 | @DiGiSoUL84 | 48 | 100% | 48 | 0 | 2026-12-09 |
-| 8 | @DunLaoghaire1 | 36 | 100% | 36 | 0 | 2026-11-24 |
-| 9 | @Kurisutian | 34 | 100% | 34 | 0 | 2026-12-10 |
-| 10 | @ericreich | 27 | 100% | 27 | 0 | 2026-12-11 |
+| 7 | @DunKalevra | 48 | 100% | 48 | 0 | 2026-12-23 |
+| 8 | @DiGiSoUL84 | 48 | 100% | 48 | 0 | 2026-12-09 |
+| 9 | @DunLaoghaire1 | 36 | 100% | 36 | 0 | 2026-11-24 |
+| 10 | @Kurisutian | 34 | 100% | 34 | 0 | 2026-12-10 |
 
 <!-- TOP_VOTERS:END -->
