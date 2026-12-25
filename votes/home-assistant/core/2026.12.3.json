@@ -91,15 +91,24 @@
           "weight": 1,
           "created_at": "2026-12-24T23:07:15.451Z",
           "updated_at": null
+        },
+        "afriemann": {
+          "verdict": "healthy",
+          "reason_category": null,
+          "notes": null,
+          "link": null,
+          "weight": 1,
+          "created_at": "2026-12-25T17:01:44.684Z",
+          "updated_at": null
         }
       },
       "verdict": {
-        "healthy_count": 10,
+        "healthy_count": 11,
         "problematic_count": 0,
         "quorum": 3,
         "quorum_reached": true,
         "auto_install_eligible": true,
-        "updated_at": "2026-12-24T23:07:15.451Z"
+        "updated_at": "2026-12-25T17:01:44.684Z"
       }
     }
   }
