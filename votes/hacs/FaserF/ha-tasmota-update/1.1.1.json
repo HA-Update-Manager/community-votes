@@ -5,11 +5,11 @@
         "tm-107": {
           "verdict": "problematic",
           "reason_category": "other",
-          "notes": null,
+          "notes": "Shows wrong version",
           "link": null,
           "weight": 1,
           "created_at": "2026-12-25T05:55:06.741Z",
-          "updated_at": "2026-12-27T09:39:49.957Z"
+          "updated_at": "2026-12-27T09:40:41.105Z"
         }
       },
       "verdict": {
@@ -18,7 +18,7 @@
         "quorum": 3,
         "quorum_reached": false,
         "auto_install_eligible": false,
-        "updated_at": "2026-12-27T09:39:49.957Z"
+        "updated_at": "2026-12-27T09:40:41.106Z"
       }
     }
   }
