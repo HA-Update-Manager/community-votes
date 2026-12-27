@@ -11,7 +11,7 @@ request.
 
 | Total votes | Voters | Jumps rated |
 |---|---|---|
-| 1135 | 54 | 879 |
+| 1165 | 56 | 904 |
 
 <!-- SUMMARY:END -->
 
@@ -87,14 +87,14 @@ whether this person is still actually around to vote today.
 | # | Voter | Total votes | Reliability | Healthy | Problematic | Last voted |
 |---|-------|-------------|-------------|---------|-------------|------------|
 | 1 | @hakbjo | 105 | 100% | 105 | 0 | 2026-12-21 |
-| 2 | @caseca | 95 | 100% | 95 | 0 | 2026-12-26 |
-| 3 | @MacdiverOne | 83 | 100% | 82 | 1 | 2026-12-25 |
+| 2 | @caseca | 99 | 100% | 99 | 0 | 2026-12-26 |
+| 3 | @MacdiverOne | 93 | 100% | 92 | 1 | 2026-12-27 |
 | 4 | @danslabs | 74 | 100% | 74 | 0 | 2026-12-24 |
 | 5 | @infosebas | 63 | 100% | 62 | 1 | 2026-12-14 |
 | 6 | @Devlin73 | 56 | 100% | 56 | 0 | 2026-12-03 |
 | 7 | @DunKalevra | 49 | 100% | 49 | 0 | 2026-12-24 |
 | 8 | @DiGiSoUL84 | 48 | 100% | 48 | 0 | 2026-12-09 |
-| 9 | @ericreich | 42 | 100% | 42 | 0 | 2026-12-24 |
+| 9 | @ericreich | 48 | 100% | 48 | 0 | 2026-12-27 |
 | 10 | @DunLaoghaire1 | 36 | 100% | 36 | 0 | 2026-11-24 |
 
 <!-- TOP_VOTERS:END -->
