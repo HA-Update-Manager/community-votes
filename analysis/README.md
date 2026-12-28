@@ -11,7 +11,7 @@ request.
 
 | Total votes | Voters | Jumps rated |
 |---|---|---|
-| 1165 | 56 | 904 |
+| 1234 | 59 | 957 |
 
 <!-- SUMMARY:END -->
 
@@ -86,15 +86,15 @@ whether this person is still actually around to vote today.
 
 | # | Voter | Total votes | Reliability | Healthy | Problematic | Last voted |
 |---|-------|-------------|-------------|---------|-------------|------------|
-| 1 | @hakbjo | 105 | 100% | 105 | 0 | 2026-12-21 |
-| 2 | @caseca | 99 | 100% | 99 | 0 | 2026-12-26 |
-| 3 | @MacdiverOne | 93 | 100% | 92 | 1 | 2026-12-27 |
-| 4 | @danslabs | 74 | 100% | 74 | 0 | 2026-12-24 |
+| 1 | @caseca | 105 | 100% | 105 | 0 | 2026-12-28 |
+| 2 | @hakbjo | 105 | 100% | 105 | 0 | 2026-12-21 |
+| 3 | @MacdiverOne | 100 | 100% | 99 | 1 | 2026-12-28 |
+| 4 | @danslabs | 82 | 100% | 82 | 0 | 2026-12-27 |
 | 5 | @infosebas | 63 | 100% | 62 | 1 | 2026-12-14 |
 | 6 | @Devlin73 | 56 | 100% | 56 | 0 | 2026-12-03 |
-| 7 | @DunKalevra | 49 | 100% | 49 | 0 | 2026-12-24 |
+| 7 | @DunKalevra | 50 | 100% | 50 | 0 | 2026-12-27 |
 | 8 | @DiGiSoUL84 | 48 | 100% | 48 | 0 | 2026-12-09 |
 | 9 | @ericreich | 48 | 100% | 48 | 0 | 2026-12-27 |
-| 10 | @DunLaoghaire1 | 36 | 100% | 36 | 0 | 2026-11-24 |
+| 10 | @subandisaputrastronghold | 40 | 100% | 40 | 0 | 2026-12-27 |
 
 <!-- TOP_VOTERS:END -->
