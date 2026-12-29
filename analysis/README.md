@@ -11,7 +11,7 @@ request.
 
 | Total votes | Voters | Jumps rated |
 |---|---|---|
-| 1234 | 59 | 957 |
+| 1298 | 61 | 1000 |
 
 <!-- SUMMARY:END -->
 
@@ -86,13 +86,13 @@ whether this person is still actually around to vote today.
 
 | # | Voter | Total votes | Reliability | Healthy | Problematic | Last voted |
 |---|-------|-------------|-------------|---------|-------------|------------|
-| 1 | @caseca | 105 | 100% | 105 | 0 | 2026-12-28 |
-| 2 | @hakbjo | 105 | 100% | 105 | 0 | 2026-12-21 |
-| 3 | @MacdiverOne | 100 | 100% | 99 | 1 | 2026-12-28 |
-| 4 | @danslabs | 82 | 100% | 82 | 0 | 2026-12-27 |
+| 1 | @hakbjo | 108 | 100% | 108 | 0 | 2026-12-29 |
+| 2 | @MacdiverOne | 106 | 100% | 105 | 1 | 2026-12-28 |
+| 3 | @caseca | 105 | 100% | 105 | 0 | 2026-12-28 |
+| 4 | @danslabs | 87 | 100% | 87 | 0 | 2026-12-29 |
 | 5 | @infosebas | 63 | 100% | 62 | 1 | 2026-12-14 |
-| 6 | @Devlin73 | 56 | 100% | 56 | 0 | 2026-12-03 |
-| 7 | @DunKalevra | 50 | 100% | 50 | 0 | 2026-12-27 |
+| 6 | @DunKalevra | 61 | 100% | 61 | 0 | 2026-12-29 |
+| 7 | @Devlin73 | 56 | 100% | 56 | 0 | 2026-12-03 |
 | 8 | @DiGiSoUL84 | 48 | 100% | 48 | 0 | 2026-12-09 |
 | 9 | @ericreich | 48 | 100% | 48 | 0 | 2026-12-27 |
 | 10 | @subandisaputrastronghold | 40 | 100% | 40 | 0 | 2026-12-27 |
