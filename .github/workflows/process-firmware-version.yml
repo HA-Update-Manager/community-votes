@@ -109,8 +109,10 @@ jobs:
                   await github.rest.repos.createOrUpdateFileContents({ owner, repo, path, message, content, sha });
                   return next;
                 } catch (err) {
-                  const isConflict = err.status === 409 || err.status === 422;
-                  if (!isConflict || attempt === maxAttempts - 1) throw err;
+                  // 5xx counts too: concurrent creates of the same new file get a bare 500
+                  // (see process-vote.yml), and re-reading on retry picks up the winner.
+                  const isRetryable = err.status === 409 || err.status === 422 || err.status >= 500;
+                  if (!isRetryable || attempt === maxAttempts - 1) throw err;
                   const backoff = Math.min(300 * 2 ** attempt, 4000);
                   await sleep(backoff + Math.floor(Math.random() * 300));
                 }
