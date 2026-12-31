@@ -29,6 +29,27 @@
         "auto_install_eligible": false,
         "updated_at": "2026-12-31T20:19:48.794Z"
       }
+    },
+    "18.5": {
+      "votes": {
+        "IVI053": {
+          "verdict": "healthy",
+          "reason_category": null,
+          "notes": null,
+          "link": null,
+          "weight": 1,
+          "created_at": "2026-12-31T21:07:51.054Z",
+          "updated_at": null
+        }
+      },
+      "verdict": {
+        "healthy_count": 1,
+        "problematic_count": 0,
+        "quorum": 3,
+        "quorum_reached": false,
+        "auto_install_eligible": false,
+        "updated_at": "2026-12-31T21:07:51.054Z"
+      }
     }
   }
 }
