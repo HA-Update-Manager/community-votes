@@ -11,7 +11,7 @@ request.
 
 | Total votes | Voters | Jumps rated |
 |---|---|---|
-| 1452 | 63 | 1114 |
+| 1477 | 63 | 1135 |
 
 <!-- SUMMARY:END -->
 
@@ -86,10 +86,10 @@ whether this person is still actually around to vote today.
 
 | # | Voter | Total votes | Reliability | Healthy | Problematic | Last voted |
 |---|-------|-------------|-------------|---------|-------------|------------|
-| 1 | @caseca | 176 | 100% | 176 | 0 | 2027-01-01 |
-| 2 | @MacdiverOne | 121 | 100% | 120 | 1 | 2026-12-31 |
+| 1 | @caseca | 184 | 100% | 184 | 0 | 2027-01-02 |
+| 2 | @MacdiverOne | 128 | 100% | 127 | 1 | 2027-01-01 |
 | 3 | @hakbjo | 108 | 100% | 108 | 0 | 2026-12-29 |
-| 4 | @danslabs | 98 | 100% | 98 | 0 | 2026-12-31 |
+| 4 | @danslabs | 102 | 100% | 102 | 0 | 2027-01-01 |
 | 5 | @DunKalevra | 69 | 100% | 69 | 0 | 2027-01-01 |
 | 6 | @infosebas | 63 | 100% | 62 | 1 | 2026-12-14 |
 | 7 | @Devlin73 | 56 | 100% | 56 | 0 | 2026-12-03 |
